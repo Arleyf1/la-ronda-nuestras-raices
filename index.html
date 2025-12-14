@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Ronda de Nuestras Raíces</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f4f6f8; color:#333;}
+    header {background:#6a1b9a; color:white; padding:30px; text-align:center;}
+    nav {background:#4a148c; display:flex; justify-content:center; flex-wrap:wrap;}
+    nav a {color:white; padding:14px 20px; text-decoration:none; font-weight:bold;}
+    nav a:hover {background:#311b92;}
+    section {padding:40px 20px; max-width:1100px; margin:auto;}
+    .card {background:white; padding:20px; margin-bottom:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);}    
+    footer {background:#6a1b9a; color:white; text-align:center; padding:15px;}
+    .kanban {display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px;}
+    .kanban-col {background:#ede7f6; padding:15px; border-radius:8px;}
+    .kanban-col h3 {text-align:center;}
+    .task {background:white; padding:10px; margin-bottom:10px; border-radius:6px; font-size:14px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>La Ronda de Nuestras Raíces</h1>
+  <p>Proyecto Cultural – Diseño de Aplicaciones Web con Metodología Ágil</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#proyecto">Proyecto</a>
+  <a href="#historias">Historias de Usuario</a>
+  <a href="#kanban">Tablero Kanban</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <div class="card">
+    <h2>Bienvenidos</h2>
+    <p>Este sitio web representa el proyecto cultural <strong>La Ronda de Nuestras Raíces</strong>, orientado a fortalecer la identidad, la memoria y las prácticas culturales del territorio, desarrollado aplicando metodologías ágiles.</p>
+  </div>
+</section>
+
+<section id="proyecto">
+  <div class="card">
+    <h2>Descripción del Proyecto</h2>
+    <p>El proyecto promueve actos lúdicos y festivos como estrategia para el fortalecimiento cultural comunitario. El sitio web funciona como una herramienta informativa y participativa para la comunidad.</p>
+    <p>Se aplicó la metodología ágil <strong>Kanban</strong>, permitiendo una mejora continua, adaptación al cambio y entrega constante de valor.</p>
+  </div>
+</section>
+
+<section id="historias">
+  <div class="card">
+    <h2>Historias de Usuario</h2>
+    <ul>
+      <li><strong>HU-01:</strong> Como habitante del territorio, quiero conocer el proyecto para participar en las actividades culturales.</li>
+      <li><strong>HU-02:</strong> Como visitante, quiero navegar fácilmente por el sitio para acceder a la información.</li>
+      <li><strong>HU-03:</strong> Como gestor cultural, quiero difundir las actividades del proyecto.</li>
+      <li><strong>HU-04:</strong> Como usuario móvil, quiero que el sitio se adapte a mi dispositivo.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="kanban">
+  <div class="card">
+    <h2>Tablero Kanban del Proyecto</h2>
+    <div class="kanban">
+      <div class="kanban-col">
+        <h3>Pendiente</h3>
+        <div class="task">Diseño inicial del sitio</div>
+        <div class="task">Definición de contenidos culturales</div>
+      </div>
+      <div class="kanban-col">
+        <h3>En Progreso</h3>
+        <div class="task">Implementación HTML y CSS</div>
+        <div class="task">Historias de usuario</div>
+      </div>
+      <div class="kanban-col">
+        <h3>En Revisión</h3>
+        <div class="task">Pruebas de usabilidad</div>
+      </div>
+      <div class="kanban-col">
+        <h3>Finalizado</h3>
+        <div class="task">Estructura base del sitio</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="card">
+    <h2>Contacto</h2>
+    <p>Este sitio es un proyecto académico desarrollado bajo principios ágiles para el fortalecimiento cultural.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 – La Ronda de Nuestras Raíces | Metodología Ágil Kanban</p>
+</footer>
+
+</body>
+</html>
